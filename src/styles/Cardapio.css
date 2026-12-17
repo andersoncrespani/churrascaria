@@ -1,0 +1,13 @@
+.cardapio { list-style: none; text-align: left; }
+.cardapio li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 24px;
+  margin-bottom: 14px;
+  border-left: 4px solid var(--brasa);
+  background: var(--carvao-claro);
+}
+.cardapio h3 { font-size: 1.4rem; }
+.cardapio strong { color: var(--ouro); font-size: 1.3rem; white-space: nowrap; }

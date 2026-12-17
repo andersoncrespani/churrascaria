@@ -1,0 +1,13 @@
+.hero {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  background:
+    linear-gradient(rgba(23, 18, 15, 0.55), var(--carvao)),
+    url("/banner.jpeg") center / cover;
+}
+.hero h1 { font-size: clamp(2.5rem, 7vw, 4.5rem); max-width: 800px; text-transform: uppercase; }
+.hero p { font-size: 1.3rem; }
